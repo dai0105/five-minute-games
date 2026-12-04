@@ -1350,10 +1350,20 @@ main {
     overflow: hidden;
 }
 
-/* PC用広告はスマホで非表示 */
+.ad-section-sp {
+    display: none;
+}
+
+/* スマホ */
 
 @media (max-width: 767px) {
+
     .ad-section-pc {
         display: none;
     }
+
+    .ad-section-sp {
+        display: block;
+    }
+
 }
