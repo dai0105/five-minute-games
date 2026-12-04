@@ -1349,3 +1349,11 @@ main {
     min-height: 90px;
     overflow: hidden;
 }
+
+/* PC用広告はスマホで非表示 */
+
+@media (max-width: 767px) {
+    .ad-section-pc {
+        display: none;
+    }
+}
